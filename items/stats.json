@@ -495,7 +495,7 @@
         "spirit": [],
         "mobility": [],
         "extra": {
-            "bonus_bullet_speed_percent": 60
+            "bonus_bullet_speed_percent": 45
         },
         "active": {
             "recharge_speed": -1
@@ -982,7 +982,7 @@
         "extra": {
             "close_range_bonus_weapon_power": 50,
             "slow_percent": 20,
-            "slow_duration": 2,
+            "slow_duration": 2.5,
             "close_range_bonus_damage_range": "15m"
         },
         "active": {
@@ -1045,8 +1045,8 @@
             "build_up_per_shot": 1.28,
             "build_up_duration": 5,
             "tick_rate": 0.5,
-            "heal_amp_receive_penalty_percent": -35,
-            "heal_amp_regen_penalty_percent": -35,
+            "heal_amp_receive_penalty_percent": -40,
+            "heal_amp_regen_penalty_percent": -40,
             "dot_multipler_troopers": 0.5
         },
         "active": {
@@ -1197,8 +1197,8 @@
         "is_active": null,
         "ability": [],
         "bullet": {
-            "bullet_lifesteal_pct": 13,
-            "damage_pct": 6
+            "bullet_lifesteal_pct": 15,
+            "damage_pct": 10
         },
         "vitality": {
             "hp": 90
@@ -1278,14 +1278,14 @@
         "ability": [],
         "bullet": [],
         "vitality": {
-            "bullet_resist": 30
+            "bullet_resist": 35
         },
         "spirit": [],
         "mobility": [],
         "extra": {
             "health_threshold": 50,
             "bullet_resist_below_threshold": 15,
-            "out_of_combat_health_regen": 3
+            "out_of_combat_health_regen": 5
         },
         "active": {
             "recharge_speed": -1
@@ -1300,15 +1300,13 @@
         "is_active": null,
         "ability": [],
         "bullet": [],
-        "vitality": {
-            "hp_regen": 3
-        },
+        "vitality": [],
         "spirit": [],
         "mobility": [],
         "extra": {
             "heal_amp_cast_percent": 20,
             "heal_amp_regen_percent": 20,
-            "out_of_combat_health_regen": 1
+            "out_of_combat_health_regen": 2
         },
         "active": {
             "recharge_speed": -1
@@ -1527,7 +1525,7 @@
             "hp": 90
         },
         "spirit": {
-            "spirit_power": 6,
+            "spirit_power": 8,
             "spirit_lifesteal": 13
         },
         "mobility": [],
@@ -1757,7 +1755,7 @@
         "extra": {
             "heal_amp_receive_penalty_percent": -35,
             "heal_amp_regen_penalty_percent": -35,
-            "heal_on_kill": 275
+            "heal_on_kill": 170
         },
         "active": {
             "duration": 8,
@@ -1782,7 +1780,7 @@
         },
         "extra": {
             "movement_speed_slow": 24,
-            "ground_dash_reduction_percent": -10
+            "ground_dash_reduction_percent": -12
         },
         "active": {
             "duration": 2,
@@ -2621,7 +2619,7 @@
             "stun_duration": 0.75,
             "delay_before_stun": 3,
             "movement_speed_slow": 24,
-            "ground_dash_reduction_percent": -10
+            "ground_dash_reduction_percent": -12
         },
         "active": {
             "duration": 2,
@@ -2695,7 +2693,7 @@
         "spirit": [],
         "mobility": [],
         "extra": {
-            "parry_cooldown_reduction": 1.75,
+            "parry_cooldown_reduction": 1.25,
             "buff_duration": 6,
             "bonus_damage_percent": 30,
             "parry_success_heal_percentage": 100
@@ -2967,7 +2965,7 @@
         "mobility": [],
         "extra": {
             "bonus_bullet_speed_percent": 60,
-            "proc_chance": 55
+            "proc_chance": 60
         },
         "active": {
             "recharge_speed": -1
@@ -3762,7 +3760,7 @@
         "ability": [],
         "bullet": [],
         "vitality": {
-            "hp": 50
+            "hp": 90
         },
         "spirit": [],
         "mobility": [],
@@ -3929,8 +3927,8 @@
         "extra": {
             "bullet_resist_reduction": -16,
             "magic_resist_reduction": -16,
-            "heal_amp_receive_penalty_percent": -35,
-            "heal_amp_regen_penalty_percent": -35,
+            "heal_amp_receive_penalty_percent": -40,
+            "heal_amp_regen_penalty_percent": -40,
             "debuff_duration": 12,
             "diminishing_multiplier": 0.5
         },
@@ -4182,7 +4180,8 @@
         "mobility": [],
         "extra": {
             "active_move_speed_penalty": "-1.5m",
-            "ground_dash_reduction_percent": -20
+            "ground_dash_reduction_percent": -20,
+            "gravity_scale": 20
         },
         "active": {
             "cooldown": 24,
@@ -4199,7 +4198,7 @@
         "is_active": null,
         "ability": [],
         "bullet": {
-            "bullet_lifesteal_pct": 28,
+            "bullet_lifesteal_pct": 30,
             "damage_pct": 12
         },
         "vitality": {
@@ -4207,7 +4206,7 @@
         },
         "spirit": {
             "spirit_power": 12,
-            "spirit_lifesteal": 28
+            "spirit_lifesteal": 30
         },
         "mobility": [],
         "extra": [],
@@ -4342,7 +4341,7 @@
         "ability": [],
         "bullet": [],
         "vitality": {
-            "spirit_resist": 18
+            "spirit_resist": 15
         },
         "spirit": [],
         "mobility": [],
@@ -4367,7 +4366,7 @@
         "is_active": null,
         "ability": [],
         "bullet": {
-            "damage_pct": 18,
+            "damage_pct": 22,
             "fire_rate": 7
         },
         "vitality": {
@@ -4442,8 +4441,8 @@
             "hp": 90
         },
         "spirit": {
-            "spirit_power": 6,
-            "spirit_lifesteal": 13
+            "spirit_power": 8,
+            "spirit_lifesteal": 15
         },
         "mobility": [],
         "extra": {
@@ -4625,9 +4624,9 @@
             "tech_power_reduction": -30
         },
         "active": {
-            "cooldown": 18,
+            "cooldown": 22,
             "duration": 12,
-            "cast_range": "40m",
+            "cast_range": "35m",
             "cast_delay": 0.1,
             "recharge_speed": -1
         }
@@ -4653,7 +4652,7 @@
             "resist_reduction_duration": 12
         },
         "active": {
-            "cooldown": 45,
+            "cooldown": 40,
             "duration": 4.5,
             "cast_range": "25m",
             "cast_delay": 0.1,
@@ -4849,8 +4848,8 @@
         },
         "mobility": [],
         "extra": {
-            "heal_amp_receive_penalty_percent": -50,
-            "heal_amp_regen_penalty_percent": -50,
+            "heal_amp_receive_penalty_percent": -55,
+            "heal_amp_regen_penalty_percent": -55,
             "tick_rate": 1,
             "dot_health_percent": 1.95
         },
@@ -5070,7 +5069,7 @@
         },
         "active": {
             "cooldown": 30,
-            "post_cast_duration": 0.5,
+            "post_cast_duration": 0.2,
             "recharge_speed": -1
         }
     },
@@ -5085,7 +5084,7 @@
         "bullet": [],
         "vitality": {
             "hp": 100,
-            "melee_resist_pct": 18
+            "melee_resist_pct": 22
         },
         "spirit": [],
         "mobility": [],
@@ -5175,9 +5174,9 @@
             "reveal_on_spotted_duration": 1.5,
             "full_invis_distance": "30m",
             "ambush_duration": 5,
-            "ambush_bonus_fire_rate": 25,
+            "ambush_build_up_duration": 6,
+            "ambush_bonus_weapon_damage": 50,
             "ambush_bonus_tech_power": 25,
-            "ambush_bonus_melee_damage": 25,
             "out_of_combat_health_regen": 5
         },
         "active": {
@@ -5440,13 +5439,13 @@
             "spirit_resist": 10
         },
         "spirit": {
-            "spirit_power": 6,
-            "spirit_lifesteal": 70
+            "spirit_power": 8,
+            "spirit_lifesteal": 75
         },
         "mobility": [],
         "extra": {
             "bonus_spirit": 30,
-            "ability_lifesteal_percent_hero_passive": 13,
+            "ability_lifesteal_percent_hero_passive": 15,
             "non_hero_ability_lifesteal_tooltip_only": 3
         },
         "active": {
@@ -5509,7 +5508,7 @@
             "tech_radius_multiplier": 10
         },
         "active": {
-            "cooldown": 45,
+            "cooldown": 55,
             "cast_range": "40m",
             "cast_delay": 0.2,
             "recharge_speed": -1
@@ -5947,7 +5946,7 @@
         "is_active": null,
         "ability": [],
         "bullet": {
-            "damage_pct": 80
+            "damage_pct": 85
         },
         "vitality": [],
         "spirit": [],
@@ -5975,8 +5974,8 @@
         "is_active": true,
         "ability": [],
         "bullet": {
-            "bullet_lifesteal_pct": 14,
-            "damage_pct": 6
+            "bullet_lifesteal_pct": 15,
+            "damage_pct": 10
         },
         "vitality": {
             "spirit_resist": 40,
@@ -5986,7 +5985,7 @@
         "mobility": [],
         "extra": {
             "active_bonus_fire_rate": 32,
-            "active_bonus_move_speed": "1m",
+            "active_bonus_move_speed": "1.5m",
             "move_while_shooting_speed_penalty_reduction_percent": 100
         },
         "active": {
@@ -6004,8 +6003,8 @@
         "is_active": true,
         "ability": [],
         "bullet": {
-            "bullet_lifesteal_pct": 13,
-            "damage_pct": 6
+            "bullet_lifesteal_pct": 15,
+            "damage_pct": 10
         },
         "vitality": {
             "hp": 100,
@@ -6015,7 +6014,7 @@
         "mobility": [],
         "extra": {
             "active_bonus_fire_rate": 34,
-            "active_bonus_lifesteal": 70,
+            "active_bonus_lifesteal": 75,
             "active_reload_percent": 75
         },
         "active": {
@@ -6134,7 +6133,7 @@
             "move_speed_bonus": "1.75m"
         },
         "extra": {
-            "healing_per_cast": 65,
+            "healing_per_cast": 40,
             "regeneration": 4,
             "regeneration_duration": 7
         },
@@ -6478,7 +6477,7 @@
         "bullet": [],
         "vitality": {
             "melee_resist_pct": 25,
-            "hp_regen": 8
+            "hp_regen": 15
         },
         "spirit": [],
         "mobility": {
@@ -6512,7 +6511,7 @@
             "proc_ammo_consumed": 2,
             "proc_bullet_velocity": 100,
             "proc_base_attack_damage_percent": 125,
-            "proc_base_attack_damage_percent_alt_fire": 40
+            "proc_base_attack_damage_percent_alt_fire": 38
         },
         "active": {
             "cooldown": 8,
@@ -6756,7 +6755,7 @@
         },
         "extra": {
             "bonus_gold_per_minute": 80,
-            "outgoing_damage_penalty_percent": -15,
+            "outgoing_damage_penalty_percent": -12,
             "think_rate": 3,
             "out_of_combat_health_regen": 1,
             "starting_gold": 400,

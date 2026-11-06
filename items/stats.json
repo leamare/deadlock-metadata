@@ -1526,7 +1526,7 @@
         },
         "spirit": {
             "spirit_power": 8,
-            "spirit_lifesteal": 13
+            "spirit_lifesteal": 15
         },
         "mobility": [],
         "extra": {
@@ -1755,6 +1755,7 @@
         "extra": {
             "heal_amp_receive_penalty_percent": -35,
             "heal_amp_regen_penalty_percent": -35,
+            "stacking_penalty_anchor_percent": 80,
             "heal_on_kill": 170
         },
         "active": {

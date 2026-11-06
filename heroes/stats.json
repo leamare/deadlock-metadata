@@ -6819,12 +6819,12 @@
                 "citadel_weapon_ratking_set": {
                     "can_zoom": true,
                     "damage": {
-                        "dps": 57,
-                        "max_dps": 77.16,
-                        "bullet_dmg": 5.7,
-                        "bullet_dmg_max": 7.716,
-                        "clip_size": 24,
-                        "full_clip_sec": 4.8,
+                        "dps": 58,
+                        "max_dps": 78.16,
+                        "bullet_dmg": 5.8,
+                        "bullet_dmg_max": 7.816,
+                        "clip_size": 26,
+                        "full_clip_sec": 5.2,
                         "reload_time": 2.8,
                         "reload_time_single_delay": 0
                     },
@@ -7141,10 +7141,10 @@
                 "citadel_weapon_nurse_set": {
                     "can_zoom": true,
                     "damage": {
-                        "dps": 35.1895,
-                        "max_dps": 48.9817,
-                        "bullet_dmg": 13.372,
-                        "bullet_dmg_max": 18.613039999999998,
+                        "dps": 38.0053,
+                        "max_dps": 51.7975,
+                        "bullet_dmg": 14.442,
+                        "bullet_dmg_max": 19.68304,
                         "clip_size": 11,
                         "full_clip_sec": 4.18,
                         "reload_time": 1.9,
@@ -7320,7 +7320,7 @@
         "melee": {
             "light_melee_damage": 50,
             "heavy_melee_damage": 116,
-            "melee_damage_per_lvl": 0.7
+            "melee_damage_per_lvl": 0.63
         },
         "vitality": {
             "hp": 780,
@@ -7341,7 +7341,7 @@
         },
         "scaling_stats": {
             "tech_power": {
-                "tech_armor_damage_reduction": 0.07
+                "tech_armor_damage_reduction": 0.05
             }
         }
     }

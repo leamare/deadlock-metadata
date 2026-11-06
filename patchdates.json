@@ -1542,9 +1542,11 @@
             "deadlock",
             "haloween"
         ],
-        "minor_dates": [],
+        "minor_dates": [
+            1793908680
+        ],
         "builds": [
-            6828
+            6828, 6860
         ]
     }
 ]

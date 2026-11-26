@@ -87,9 +87,9 @@
             "melee_damage_per_lvl": 1.58
         },
         "vitality": {
-            "hp": 780,
+            "hp": 715,
             "hp_regen": 2,
-            "hp_per_lvl": 62,
+            "hp_per_lvl": 64,
             "bullet_resist": 0,
             "spirit_resist": 0,
             "bullet_resist_per_level": 0,
@@ -111,16 +111,16 @@
             "weapon_power": 0,
             "reload_speed": 1,
             "power_scale": 1,
-            "bullet_dmg_per_lvl": 0.088,
+            "bullet_dmg_per_lvl": 0.092,
             "attack_range_per_level": 0,
             "set": {
                 "citadel_weapon_inferno_set": {
                     "can_zoom": true,
                     "damage": {
                         "dps": 52.381,
-                        "max_dps": 64.1143,
+                        "max_dps": 64.6476,
                         "bullet_dmg": 5.5,
-                        "bullet_dmg_max": 6.732,
+                        "bullet_dmg_max": 6.788,
                         "clip_size": 27,
                         "full_clip_sec": 2.835,
                         "reload_time": 2.25,
@@ -193,9 +193,9 @@
             "melee_damage_per_lvl": 1.58
         },
         "vitality": {
-            "hp": 830,
+            "hp": 760,
             "hp_regen": 2,
-            "hp_per_lvl": 39,
+            "hp_per_lvl": 41,
             "bullet_resist": 0,
             "spirit_resist": 0,
             "bullet_resist_per_level": 0,
@@ -217,16 +217,16 @@
             "weapon_power": 0,
             "reload_speed": 1,
             "power_scale": 1,
-            "bullet_dmg_per_lvl": 0.24,
+            "bullet_dmg_per_lvl": 0.252,
             "attack_range_per_level": 0,
             "set": {
                 "citadel_weapon_gigawatt_set": {
                     "can_zoom": true,
                     "damage": {
                         "dps": 75.2613,
-                        "max_dps": 98.676,
+                        "max_dps": 99.8467,
                         "bullet_dmg": 10.8,
-                        "bullet_dmg_max": 14.16,
+                        "bullet_dmg_max": 14.328000000000001,
                         "clip_size": 29,
                         "full_clip_sec": 4.161499999999999,
                         "reload_time": 2.35,
@@ -299,9 +299,9 @@
             "melee_damage_per_lvl": 1.58
         },
         "vitality": {
-            "hp": 730,
+            "hp": 670,
             "hp_regen": 1,
-            "hp_per_lvl": 41,
+            "hp_per_lvl": 43,
             "bullet_resist": 0,
             "spirit_resist": 0,
             "bullet_resist_per_level": 0,
@@ -405,9 +405,9 @@
             "melee_damage_per_lvl": 1.58
         },
         "vitality": {
-            "hp": 755,
+            "hp": 690,
             "hp_regen": 2,
-            "hp_per_lvl": 28,
+            "hp_per_lvl": 30,
             "bullet_resist": 0,
             "spirit_resist": 0,
             "bullet_resist_per_level": 0,
@@ -433,16 +433,16 @@
             "weapon_power": 0,
             "reload_speed": 1,
             "power_scale": 1,
-            "bullet_dmg_per_lvl": 1,
+            "bullet_dmg_per_lvl": 1.05,
             "attack_range_per_level": 0,
             "set": {
                 "citadel_weapon_ghost_set": {
                     "can_zoom": true,
                     "damage": {
                         "dps": 43.8095,
-                        "max_dps": 73.4392,
+                        "max_dps": 74.9206,
                         "bullet_dmg": 20.7,
-                        "bullet_dmg_max": 34.7,
+                        "bullet_dmg_max": 35.4,
                         "clip_size": 9,
                         "full_clip_sec": 4.2524999999999995,
                         "reload_time": 2.585,
@@ -515,9 +515,9 @@
             "melee_damage_per_lvl": 1.58
         },
         "vitality": {
-            "hp": 880,
+            "hp": 805,
             "hp_regen": 1,
-            "hp_per_lvl": 51,
+            "hp_per_lvl": 54,
             "bullet_resist": 0,
             "spirit_resist": 0,
             "bullet_resist_per_level": 0,
@@ -539,16 +539,16 @@
             "weapon_power": 0,
             "reload_speed": 1,
             "power_scale": 1,
-            "bullet_dmg_per_lvl": 0.1,
+            "bullet_dmg_per_lvl": 0.105,
             "attack_range_per_level": 0,
             "set": {
                 "citadel_weapon_bull_set": {
                     "can_zoom": true,
                     "damage": {
                         "dps": 54,
-                        "max_dps": 74,
+                        "max_dps": 75,
                         "bullet_dmg": 3.78,
-                        "bullet_dmg_max": 5.18,
+                        "bullet_dmg_max": 5.25,
                         "clip_size": 9,
                         "full_clip_sec": 5.67,
                         "reload_time": 0.3525,
@@ -618,9 +618,9 @@
             "melee_damage_per_lvl": 1.738
         },
         "vitality": {
-            "hp": 800,
+            "hp": 735,
             "hp_regen": 1.5,
-            "hp_per_lvl": 49,
+            "hp_per_lvl": 51,
             "bullet_resist": 0,
             "spirit_resist": 0,
             "bullet_resist_per_level": 0,
@@ -724,17 +724,17 @@
             "melee_damage_per_lvl": 1.58
         },
         "vitality": {
-            "hp": 730,
-            "hp_regen": 2,
-            "hp_per_lvl": 35,
+            "hp": 670,
+            "hp_regen": 1,
+            "hp_per_lvl": 37,
             "bullet_resist": 0,
             "spirit_resist": 0,
             "bullet_resist_per_level": 0,
             "spirit_resist_per_level": 0
         },
         "mobility": {
-            "move_speed": 7.2,
-            "sprint_speed": 1.6,
+            "move_speed": 6.8,
+            "sprint_speed": 1.2,
             "crouch_speed": 4.75,
             "move_acceleration": 4,
             "stamina": 3,
@@ -752,16 +752,16 @@
             "weapon_power": 0,
             "reload_speed": 1,
             "power_scale": 1,
-            "bullet_dmg_per_lvl": 0.171,
+            "bullet_dmg_per_lvl": 0.18,
             "attack_range_per_level": 0,
             "set": {
                 "citadel_weapon_engineer_set": {
                     "can_zoom": true,
                     "damage": {
                         "dps": 28.9524,
-                        "max_dps": 40.3524,
+                        "max_dps": 40.9524,
                         "bullet_dmg": 6.08,
-                        "bullet_dmg_max": 8.474,
+                        "bullet_dmg_max": 8.6,
                         "clip_size": 66,
                         "full_clip_sec": 13.86,
                         "reload_time": 3.29,
@@ -834,9 +834,9 @@
             "melee_damage_per_lvl": 1.58
         },
         "vitality": {
-            "hp": 780,
+            "hp": 715,
             "hp_regen": 2,
-            "hp_per_lvl": 52,
+            "hp_per_lvl": 54,
             "bullet_resist": 0,
             "spirit_resist": 0,
             "bullet_resist_per_level": 0,
@@ -858,16 +858,16 @@
             "weapon_power": 0,
             "reload_speed": 1,
             "power_scale": 1,
-            "bullet_dmg_per_lvl": 0.26,
+            "bullet_dmg_per_lvl": 0.273,
             "attack_range_per_level": 0,
             "set": {
                 "citadel_weapon_chrono_set": {
                     "can_zoom": true,
                     "damage": {
                         "dps": 57.8231,
-                        "max_dps": 88.7755,
+                        "max_dps": 90.3231,
                         "bullet_dmg": 6.8,
-                        "bullet_dmg_max": 10.44,
+                        "bullet_dmg_max": 10.622,
                         "clip_size": 40,
                         "full_clip_sec": 4.704,
                         "reload_time": 2.585,
@@ -940,9 +940,9 @@
             "melee_damage_per_lvl": 1.58
         },
         "vitality": {
-            "hp": 730,
+            "hp": 670,
             "hp_regen": 1,
-            "hp_per_lvl": 46,
+            "hp_per_lvl": 48,
             "bullet_resist": 0,
             "spirit_resist": 0,
             "bullet_resist_per_level": 0,
@@ -964,16 +964,16 @@
             "weapon_power": 0,
             "reload_speed": 1,
             "power_scale": 1,
-            "bullet_dmg_per_lvl": 0.5,
+            "bullet_dmg_per_lvl": 0.525,
             "attack_range_per_level": 0,
             "set": {
                 "citadel_weapon_sumo_set": {
                     "can_zoom": true,
                     "damage": {
                         "dps": 48,
-                        "max_dps": 74.6667,
+                        "max_dps": 76,
                         "bullet_dmg": 12.6,
-                        "bullet_dmg_max": 19.6,
+                        "bullet_dmg_max": 19.95,
                         "clip_size": 20,
                         "full_clip_sec": 5.25,
                         "reload_time": 2.35,
@@ -1046,9 +1046,9 @@
             "melee_damage_per_lvl": 1.58
         },
         "vitality": {
-            "hp": 880,
+            "hp": 805,
             "hp_regen": 1.75,
-            "hp_per_lvl": 61,
+            "hp_per_lvl": 64,
             "bullet_resist": 0,
             "spirit_resist": 0,
             "bullet_resist_per_level": 0.625,
@@ -1070,16 +1070,16 @@
             "weapon_power": 0,
             "reload_speed": 1,
             "power_scale": 1,
-            "bullet_dmg_per_lvl": 0.418,
+            "bullet_dmg_per_lvl": 0.439,
             "attack_range_per_level": 0,
             "set": {
                 "citadel_weapon_kelvin_set": {
                     "can_zoom": true,
                     "damage": {
                         "dps": 70.8571,
-                        "max_dps": 93.1505,
+                        "max_dps": 94.2705,
                         "bullet_dmg": 18.6,
-                        "bullet_dmg_max": 24.452,
+                        "bullet_dmg_max": 24.746000000000002,
                         "clip_size": 14,
                         "full_clip_sec": 3.6750000000000003,
                         "reload_time": 2.585,
@@ -1152,9 +1152,9 @@
             "melee_damage_per_lvl": 1.58
         },
         "vitality": {
-            "hp": 880,
+            "hp": 805,
             "hp_regen": 1,
-            "hp_per_lvl": 60,
+            "hp_per_lvl": 63,
             "bullet_resist": 0,
             "spirit_resist": 0,
             "bullet_resist_per_level": 0,
@@ -1258,9 +1258,9 @@
             "melee_damage_per_lvl": 1.58
         },
         "vitality": {
-            "hp": 730,
+            "hp": 670,
             "hp_regen": 2,
-            "hp_per_lvl": 33,
+            "hp_per_lvl": 35,
             "bullet_resist": 0,
             "spirit_resist": 0,
             "bullet_resist_per_level": 0,
@@ -1286,18 +1286,18 @@
             "weapon_power": 0,
             "reload_speed": 1,
             "power_scale": 1,
-            "bullet_dmg_per_lvl": 1.144,
+            "bullet_dmg_per_lvl": 1.05,
             "attack_range_per_level": 0,
             "set": {
                 "citadel_weapon_astro_set": {
                     "can_zoom": true,
                     "damage": {
                         "dps": 41.6931,
-                        "max_dps": 75.5894,
+                        "max_dps": 72.8042,
                         "bullet_dmg": 19.7,
-                        "bullet_dmg_max": 35.715999999999994,
-                        "clip_size": 10,
-                        "full_clip_sec": 4.725,
+                        "bullet_dmg_max": 34.4,
+                        "clip_size": 8,
+                        "full_clip_sec": 3.7799999999999994,
                         "reload_time": 2.75,
                         "reload_time_single_delay": 0
                     },
@@ -1368,9 +1368,9 @@
             "melee_damage_per_lvl": 1.58
         },
         "vitality": {
-            "hp": 780,
+            "hp": 715,
             "hp_regen": 2,
-            "hp_per_lvl": 43,
+            "hp_per_lvl": 45,
             "bullet_resist": 0,
             "spirit_resist": 0,
             "bullet_resist_per_level": 0,
@@ -1392,16 +1392,16 @@
             "weapon_power": 0,
             "reload_speed": 1,
             "power_scale": 1,
-            "bullet_dmg_per_lvl": 0.115,
+            "bullet_dmg_per_lvl": 0.121,
             "attack_range_per_level": 59,
             "set": {
                 "citadel_weapon_bebop_set": {
                     "can_zoom": true,
                     "damage": {
                         "dps": 59.2857,
-                        "max_dps": 78.4524,
+                        "max_dps": 79.4524,
                         "bullet_dmg": 4.98,
-                        "bullet_dmg_max": 6.590000000000001,
+                        "bullet_dmg_max": 6.674,
                         "clip_size": 66,
                         "full_clip_sec": 5.5440000000000005,
                         "reload_time": 2.35,
@@ -1474,9 +1474,9 @@
             "melee_damage_per_lvl": 1.58
         },
         "vitality": {
-            "hp": 880,
+            "hp": 805,
             "hp_regen": 2.5,
-            "hp_per_lvl": 52,
+            "hp_per_lvl": 55,
             "bullet_resist": 0,
             "spirit_resist": 0,
             "bullet_resist_per_level": 0.3,
@@ -1498,16 +1498,16 @@
             "weapon_power": 0,
             "reload_speed": 1,
             "power_scale": 1,
-            "bullet_dmg_per_lvl": 0.043,
+            "bullet_dmg_per_lvl": 0.045,
             "attack_range_per_level": 0,
             "set": {
                 "citadel_weapon_nano_set": {
                     "can_zoom": true,
                     "damage": {
                         "dps": 78.8571,
-                        "max_dps": 104.6571,
+                        "max_dps": 105.8571,
                         "bullet_dmg": 1.84,
-                        "bullet_dmg_max": 2.442,
+                        "bullet_dmg_max": 2.47,
                         "clip_size": 12,
                         "full_clip_sec": 2.52,
                         "reload_time": 2.6,
@@ -1580,9 +1580,9 @@
             "melee_damage_per_lvl": 1.58
         },
         "vitality": {
-            "hp": 730,
+            "hp": 670,
             "hp_regen": 2,
-            "hp_per_lvl": 37,
+            "hp_per_lvl": 39,
             "bullet_resist": 0,
             "spirit_resist": 0,
             "bullet_resist_per_level": 0,
@@ -1604,16 +1604,16 @@
             "weapon_power": 0,
             "reload_speed": 1,
             "power_scale": 1,
-            "bullet_dmg_per_lvl": 0.85,
+            "bullet_dmg_per_lvl": 0.893,
             "attack_range_per_level": 0,
             "set": {
                 "citadel_weapon_archer_set": {
                     "can_zoom": true,
                     "damage": {
                         "dps": 39.1833,
-                        "max_dps": 59.0167,
+                        "max_dps": 60.02,
                         "bullet_dmg": 23.51,
-                        "bullet_dmg_max": 35.410000000000004,
+                        "bullet_dmg_max": 36.012,
                         "clip_size": 17,
                         "full_clip_sec": 10.2,
                         "reload_time": 2.35,
@@ -1686,9 +1686,9 @@
             "melee_damage_per_lvl": 1.58
         },
         "vitality": {
-            "hp": 780,
+            "hp": 715,
             "hp_regen": 1.5,
-            "hp_per_lvl": 38,
+            "hp_per_lvl": 40,
             "bullet_resist": 0,
             "spirit_resist": 0,
             "bullet_resist_per_level": 0,
@@ -1715,18 +1715,18 @@
             "weapon_power": 0,
             "reload_speed": 1,
             "power_scale": 1,
-            "bullet_dmg_per_lvl": 0.0881,
+            "bullet_dmg_per_lvl": 0.0925,
             "attack_range_per_level": 0,
             "set": {
                 "citadel_weapon_digger_set": {
                     "can_zoom": true,
                     "damage": {
                         "dps": 59.6825,
-                        "max_dps": 85.7862,
+                        "max_dps": 87.0899,
                         "bullet_dmg": 2.82,
-                        "bullet_dmg_max": 4.0534,
-                        "clip_size": 20,
-                        "full_clip_sec": 3.78,
+                        "bullet_dmg_max": 4.115,
+                        "clip_size": 25,
+                        "full_clip_sec": 4.725,
                         "reload_time": 2.82,
                         "reload_time_single_delay": 0
                     },
@@ -1797,9 +1797,9 @@
             "melee_damage_per_lvl": 1.58
         },
         "vitality": {
-            "hp": 930,
+            "hp": 855,
             "hp_regen": 1,
-            "hp_per_lvl": 65,
+            "hp_per_lvl": 68,
             "bullet_resist": 0,
             "spirit_resist": 0,
             "bullet_resist_per_level": 0,
@@ -1821,16 +1821,16 @@
             "weapon_power": 0,
             "reload_speed": 1,
             "power_scale": 1,
-            "bullet_dmg_per_lvl": 0.165,
+            "bullet_dmg_per_lvl": 0.173,
             "attack_range_per_level": 0,
             "set": {
                 "citadel_weapon_shiv_set": {
                     "can_zoom": false,
                     "damage": {
                         "dps": 52.2449,
-                        "max_dps": 77.3878,
+                        "max_dps": 78.6068,
                         "bullet_dmg": 4.8,
-                        "bullet_dmg_max": 7.109999999999999,
+                        "bullet_dmg_max": 7.2219999999999995,
                         "clip_size": 10,
                         "full_clip_sec": 5.5125,
                         "reload_time": 2.8,
@@ -1903,9 +1903,9 @@
             "melee_damage_per_lvl": 1.58
         },
         "vitality": {
-            "hp": 830,
+            "hp": 760,
             "hp_regen": 2,
-            "hp_per_lvl": 46,
+            "hp_per_lvl": 48,
             "bullet_resist": 0,
             "spirit_resist": 0,
             "bullet_resist_per_level": 0,
@@ -1927,16 +1927,16 @@
             "weapon_power": 0,
             "reload_speed": 1,
             "power_scale": 1,
-            "bullet_dmg_per_lvl": 0.08,
+            "bullet_dmg_per_lvl": 0.084,
             "attack_range_per_level": 0,
             "set": {
                 "citadel_weapon_tengu_set": {
                     "can_zoom": true,
                     "damage": {
                         "dps": 60.5442,
-                        "max_dps": 75.7823,
+                        "max_dps": 76.5442,
                         "bullet_dmg": 4.45,
-                        "bullet_dmg_max": 5.57,
+                        "bullet_dmg_max": 5.626,
                         "clip_size": 33,
                         "full_clip_sec": 2.4255,
                         "reload_time": 2.444,
@@ -2009,9 +2009,9 @@
             "melee_damage_per_lvl": 1.58
         },
         "vitality": {
-            "hp": 755,
+            "hp": 690,
             "hp_regen": 2,
-            "hp_per_lvl": 45,
+            "hp_per_lvl": 44,
             "bullet_resist": 0,
             "spirit_resist": 0,
             "bullet_resist_per_level": 0,
@@ -2115,7 +2115,7 @@
             "melee_damage_per_lvl": 1.58
         },
         "vitality": {
-            "hp": 780,
+            "hp": 715,
             "hp_regen": 2,
             "hp_per_lvl": 63,
             "bullet_resist": 0,
@@ -2221,9 +2221,9 @@
             "melee_damage_per_lvl": 1.58
         },
         "vitality": {
-            "hp": 805,
+            "hp": 740,
             "hp_regen": 2,
-            "hp_per_lvl": 60,
+            "hp_per_lvl": 67,
             "bullet_resist": 0,
             "spirit_resist": 0,
             "bullet_resist_per_level": 0,
@@ -2250,16 +2250,16 @@
             "weapon_power": 0,
             "reload_speed": 1,
             "power_scale": 1,
-            "bullet_dmg_per_lvl": 0.154,
+            "bullet_dmg_per_lvl": 0.162,
             "attack_range_per_level": 0,
             "set": {
                 "citadel_weapon_yamato_set": {
                     "can_zoom": false,
                     "damage": {
                         "dps": 63.2143,
-                        "max_dps": 88.881,
+                        "max_dps": 90.2143,
                         "bullet_dmg": 5.31,
-                        "bullet_dmg_max": 7.465999999999999,
+                        "bullet_dmg_max": 7.577999999999999,
                         "clip_size": 12,
                         "full_clip_sec": 5.04,
                         "reload_time": 2.444,
@@ -2330,9 +2330,9 @@
             "melee_damage_per_lvl": 1.58
         },
         "vitality": {
-            "hp": 730,
+            "hp": 670,
             "hp_regen": 1,
-            "hp_per_lvl": 45,
+            "hp_per_lvl": 47,
             "bullet_resist": 0,
             "spirit_resist": 0,
             "bullet_resist_per_level": 0,
@@ -2358,16 +2358,16 @@
             "weapon_power": 0,
             "reload_speed": 1,
             "power_scale": 1,
-            "bullet_dmg_per_lvl": 0.31,
+            "bullet_dmg_per_lvl": 0.326,
             "attack_range_per_level": 0,
             "set": {
                 "citadel_weapon_lash_set": {
                     "can_zoom": true,
                     "damage": {
                         "dps": 58.9547,
-                        "max_dps": 89.1986,
+                        "max_dps": 90.7596,
                         "bullet_dmg": 8.46,
-                        "bullet_dmg_max": 12.8,
+                        "bullet_dmg_max": 13.024000000000001,
                         "clip_size": 29,
                         "full_clip_sec": 4.161499999999999,
                         "reload_time": 2.35,
@@ -2440,9 +2440,9 @@
             "melee_damage_per_lvl": 1.58
         },
         "vitality": {
-            "hp": 780,
+            "hp": 715,
             "hp_regen": 2,
-            "hp_per_lvl": 50,
+            "hp_per_lvl": 52,
             "bullet_resist": 0,
             "spirit_resist": 10,
             "bullet_resist_per_level": 0,
@@ -2464,16 +2464,16 @@
             "weapon_power": 0,
             "reload_speed": 1,
             "power_scale": 1,
-            "bullet_dmg_per_lvl": 0.36,
+            "bullet_dmg_per_lvl": 0.378,
             "attack_range_per_level": 0,
             "set": {
                 "citadel_weapon_viscous_set": {
                     "can_zoom": false,
                     "damage": {
                         "dps": 49.2381,
-                        "max_dps": 73.2381,
+                        "max_dps": 74.4381,
                         "bullet_dmg": 10.34,
-                        "bullet_dmg_max": 15.379999999999999,
+                        "bullet_dmg_max": 15.632,
                         "clip_size": 20,
                         "full_clip_sec": 4.2,
                         "reload_time": 2.5,
@@ -2546,9 +2546,9 @@
             "melee_damage_per_lvl": 1.58
         },
         "vitality": {
-            "hp": 780,
+            "hp": 715,
             "hp_regen": 2,
-            "hp_per_lvl": 45,
+            "hp_per_lvl": 47,
             "bullet_resist": 0,
             "spirit_resist": 0,
             "bullet_resist_per_level": 0,
@@ -2570,16 +2570,16 @@
             "weapon_power": 0,
             "reload_speed": 1,
             "power_scale": 1,
-            "bullet_dmg_per_lvl": 0.924,
+            "bullet_dmg_per_lvl": 0.97,
             "attack_range_per_level": 0,
             "set": {
                 "citadel_weapon_gunslinger2_set": {
                     "can_zoom": true,
                     "damage": {
                         "dps": 100,
-                        "max_dps": 143.12,
+                        "max_dps": 145.2667,
                         "bullet_dmg": 30,
-                        "bullet_dmg_max": 42.936,
+                        "bullet_dmg_max": 43.58,
                         "clip_size": 6,
                         "full_clip_sec": 1.7999999999999998,
                         "reload_time": 2.75,
@@ -2652,7 +2652,7 @@
             "melee_damage_per_lvl": 1.58
         },
         "vitality": {
-            "hp": 780,
+            "hp": 715,
             "hp_regen": 2,
             "hp_per_lvl": 63,
             "bullet_resist": 0,
@@ -2758,7 +2758,7 @@
             "melee_damage_per_lvl": 1.58
         },
         "vitality": {
-            "hp": 780,
+            "hp": 715,
             "hp_regen": 2,
             "hp_per_lvl": 63,
             "bullet_resist": 0,
@@ -2864,9 +2864,9 @@
             "melee_damage_per_lvl": 1.58
         },
         "vitality": {
-            "hp": 780,
+            "hp": 715,
             "hp_regen": 2,
-            "hp_per_lvl": 62,
+            "hp_per_lvl": 64,
             "bullet_resist": 0,
             "spirit_resist": 0,
             "bullet_resist_per_level": 0,
@@ -3074,7 +3074,7 @@
             "melee_damage_per_lvl": 1.58
         },
         "vitality": {
-            "hp": 780,
+            "hp": 715,
             "hp_regen": 2,
             "hp_per_lvl": 63,
             "bullet_resist": 0,
@@ -3180,7 +3180,7 @@
             "melee_damage_per_lvl": 1.58
         },
         "vitality": {
-            "hp": 780,
+            "hp": 715,
             "hp_regen": 2,
             "hp_per_lvl": 63,
             "bullet_resist": 0,
@@ -3204,16 +3204,16 @@
             "weapon_power": 0,
             "reload_speed": 1,
             "power_scale": 1,
-            "bullet_dmg_per_lvl": 0.14,
+            "bullet_dmg_per_lvl": 0.147,
             "attack_range_per_level": 0,
             "set": {
                 "citadel_weapon_synth_set": {
                     "can_zoom": true,
                     "damage": {
                         "dps": 57.0667,
-                        "max_dps": 83.2,
+                        "max_dps": 84.5067,
                         "bullet_dmg": 4.28,
-                        "bullet_dmg_max": 6.24,
+                        "bullet_dmg_max": 6.338,
                         "clip_size": 11,
                         "full_clip_sec": 5.775,
                         "reload_time": 2.82,
@@ -3283,9 +3283,9 @@
             "melee_damage_per_lvl": 1.58
         },
         "vitality": {
-            "hp": 780,
+            "hp": 715,
             "hp_regen": 1,
-            "hp_per_lvl": 36,
+            "hp_per_lvl": 38,
             "bullet_resist": 0,
             "spirit_resist": -15,
             "bullet_resist_per_level": 0,
@@ -3389,7 +3389,7 @@
             "melee_damage_per_lvl": 1.58
         },
         "vitality": {
-            "hp": 780,
+            "hp": 715,
             "hp_regen": 2,
             "hp_per_lvl": 63,
             "bullet_resist": 0,
@@ -3413,16 +3413,16 @@
             "weapon_power": 0,
             "reload_speed": 1,
             "power_scale": 1,
-            "bullet_dmg_per_lvl": 0.3,
+            "bullet_dmg_per_lvl": 0.315,
             "attack_range_per_level": 0,
             "set": {
                 "citadel_weapon_mirage_set": {
                     "can_zoom": true,
                     "damage": {
                         "dps": 40.2721,
-                        "max_dps": 51.7007,
+                        "max_dps": 52.2721,
                         "bullet_dmg": 14.8,
-                        "bullet_dmg_max": 19,
+                        "bullet_dmg_max": 19.21,
                         "clip_size": 16,
                         "full_clip_sec": 5.88,
                         "reload_time": 2.6,
@@ -3495,9 +3495,9 @@
             "melee_damage_per_lvl": 1.58
         },
         "vitality": {
-            "hp": 730,
+            "hp": 670,
             "hp_regen": 1.5,
-            "hp_per_lvl": 45,
+            "hp_per_lvl": 47,
             "bullet_resist": 0,
             "spirit_resist": 0,
             "bullet_resist_per_level": 0,
@@ -3519,16 +3519,16 @@
             "weapon_power": 0,
             "reload_speed": 1,
             "power_scale": 1,
-            "bullet_dmg_per_lvl": 0.22,
+            "bullet_dmg_per_lvl": 0.231,
             "attack_range_per_level": 0,
             "set": {
                 "citadel_weapon_slork_set": {
                     "can_zoom": true,
                     "damage": {
                         "dps": 56,
-                        "max_dps": 103.9111,
+                        "max_dps": 106.3067,
                         "bullet_dmg": 3.6,
-                        "bullet_dmg_max": 6.68,
+                        "bullet_dmg_max": 6.834,
                         "clip_size": 13,
                         "full_clip_sec": 5.85,
                         "reload_time": 0.3,
@@ -3598,7 +3598,7 @@
             "melee_damage_per_lvl": 1.58
         },
         "vitality": {
-            "hp": 780,
+            "hp": 715,
             "hp_regen": 2,
             "hp_per_lvl": 54,
             "bullet_resist": 0,
@@ -3728,16 +3728,16 @@
             "weapon_power": 0,
             "reload_speed": 1,
             "power_scale": 1,
-            "bullet_dmg_per_lvl": 0.22,
+            "bullet_dmg_per_lvl": 0.231,
             "attack_range_per_level": 0,
             "set": {
                 "citadel_weapon_targetdummy_set": {
                     "can_zoom": true,
                     "damage": {
                         "dps": 58,
-                        "max_dps": 73.4,
+                        "max_dps": 74.17,
                         "bullet_dmg": 11.6,
-                        "bullet_dmg_max": 14.68,
+                        "bullet_dmg_max": 14.834,
                         "clip_size": 15,
                         "full_clip_sec": 3,
                         "reload_time": 2,
@@ -3834,16 +3834,16 @@
             "weapon_power": 0,
             "reload_speed": 1,
             "power_scale": 1,
-            "bullet_dmg_per_lvl": 0.077,
+            "bullet_dmg_per_lvl": 0.081,
             "attack_range_per_level": 0,
             "set": {
                 "citadel_weapon_bomber_set": {
                     "can_zoom": true,
                     "damage": {
                         "dps": 61.1111,
-                        "max_dps": 73.0889,
+                        "max_dps": 73.7111,
                         "bullet_dmg": 5.5,
-                        "bullet_dmg_max": 6.578,
+                        "bullet_dmg_max": 6.634,
                         "clip_size": 30,
                         "full_clip_sec": 2.7,
                         "reload_time": 2.5,
@@ -3916,7 +3916,7 @@
             "melee_damage_per_lvl": 1.58
         },
         "vitality": {
-            "hp": 780,
+            "hp": 715,
             "hp_regen": 2,
             "hp_per_lvl": 63,
             "bullet_resist": 0,
@@ -3940,16 +3940,16 @@
             "weapon_power": 0,
             "reload_speed": 1,
             "power_scale": 1,
-            "bullet_dmg_per_lvl": 0.077,
+            "bullet_dmg_per_lvl": 0.081,
             "attack_range_per_level": 0,
             "set": {
                 "citadel_weapon_shieldguy_set": {
                     "can_zoom": true,
                     "damage": {
                         "dps": 61.1111,
-                        "max_dps": 73.0889,
+                        "max_dps": 73.7111,
                         "bullet_dmg": 5.5,
-                        "bullet_dmg_max": 6.578,
+                        "bullet_dmg_max": 6.634,
                         "clip_size": 30,
                         "full_clip_sec": 2.7,
                         "reload_time": 2.5,
@@ -4022,7 +4022,7 @@
             "melee_damage_per_lvl": 1.58
         },
         "vitality": {
-            "hp": 780,
+            "hp": 715,
             "hp_regen": 2,
             "hp_per_lvl": 63,
             "bullet_resist": 0,
@@ -4046,16 +4046,16 @@
             "weapon_power": 0,
             "reload_speed": 1,
             "power_scale": 1,
-            "bullet_dmg_per_lvl": 0.178,
+            "bullet_dmg_per_lvl": 0.187,
             "attack_range_per_level": 0,
             "set": {
                 "citadel_weapon_viper_set": {
                     "can_zoom": true,
                     "damage": {
                         "dps": 94,
-                        "max_dps": 129.6,
+                        "max_dps": 131.4,
                         "bullet_dmg": 6.58,
-                        "bullet_dmg_max": 9.072,
+                        "bullet_dmg_max": 9.198,
                         "clip_size": 24,
                         "full_clip_sec": 1.6800000000000002,
                         "reload_time": 1.6,
@@ -4130,9 +4130,9 @@
             "melee_damage_per_lvl": 1.58
         },
         "vitality": {
-            "hp": 780,
+            "hp": 715,
             "hp_regen": 2,
-            "hp_per_lvl": 35,
+            "hp_per_lvl": 37,
             "bullet_resist": 0,
             "spirit_resist": 0,
             "bullet_resist_per_level": 0,
@@ -4158,16 +4158,16 @@
             "weapon_power": 0,
             "reload_speed": 1,
             "power_scale": 1,
-            "bullet_dmg_per_lvl": 0.242,
+            "bullet_dmg_per_lvl": 0.254,
             "attack_range_per_level": 0,
             "set": {
                 "citadel_weapon_vandal_set": {
                     "can_zoom": true,
                     "damage": {
                         "dps": 10,
-                        "max_dps": 21.2933,
+                        "max_dps": 21.8533,
                         "bullet_dmg": 3,
-                        "bullet_dmg_max": 6.388,
+                        "bullet_dmg_max": 6.556,
                         "clip_size": 150,
                         "full_clip_sec": 45,
                         "reload_time": 5,
@@ -4240,7 +4240,7 @@
             "melee_damage_per_lvl": 1.58
         },
         "vitality": {
-            "hp": 780,
+            "hp": 715,
             "hp_regen": 2,
             "hp_per_lvl": 53,
             "bullet_resist": 0,
@@ -4264,16 +4264,16 @@
             "weapon_power": 0,
             "reload_speed": 1,
             "power_scale": 1,
-            "bullet_dmg_per_lvl": 0.55,
+            "bullet_dmg_per_lvl": 0.578,
             "attack_range_per_level": 0,
             "set": {
                 "citadel_weapon_magician_set": {
                     "can_zoom": true,
                     "damage": {
                         "dps": 52.381,
-                        "max_dps": 76.8254,
+                        "max_dps": 78.0698,
                         "bullet_dmg": 16.5,
-                        "bullet_dmg_max": 24.200000000000003,
+                        "bullet_dmg_max": 24.592,
                         "clip_size": 16,
                         "full_clip_sec": 5.04,
                         "reload_time": 2.5,
@@ -4346,9 +4346,9 @@
             "melee_damage_per_lvl": 1.58
         },
         "vitality": {
-            "hp": 730,
+            "hp": 670,
             "hp_regen": 1,
-            "hp_per_lvl": 38,
+            "hp_per_lvl": 40,
             "bullet_resist": 0,
             "spirit_resist": 0,
             "bullet_resist_per_level": 0,
@@ -4374,16 +4374,16 @@
             "weapon_power": 0,
             "reload_speed": 1,
             "power_scale": 1,
-            "bullet_dmg_per_lvl": 0.22,
+            "bullet_dmg_per_lvl": 0.231,
             "attack_range_per_level": 0,
             "set": {
                 "citadel_weapon_trapper_set": {
                     "can_zoom": true,
                     "damage": {
                         "dps": 86.6667,
-                        "max_dps": 153.4,
+                        "max_dps": 156.7367,
                         "bullet_dmg": 4,
-                        "bullet_dmg_max": 7.08,
+                        "bullet_dmg_max": 7.234,
                         "clip_size": 8,
                         "full_clip_sec": 4.8,
                         "reload_time": 2.82,
@@ -4456,7 +4456,7 @@
             "melee_damage_per_lvl": 1.58
         },
         "vitality": {
-            "hp": 780,
+            "hp": 715,
             "hp_regen": 2,
             "hp_per_lvl": 67,
             "bullet_resist": 0,
@@ -4480,16 +4480,16 @@
             "weapon_power": 0,
             "reload_speed": 1,
             "power_scale": 1,
-            "bullet_dmg_per_lvl": 0.803,
+            "bullet_dmg_per_lvl": 0.843,
             "attack_range_per_level": 0,
             "set": {
                 "citadel_weapon_operative_set": {
                     "can_zoom": true,
                     "damage": {
                         "dps": 67.5,
-                        "max_dps": 137.7625,
+                        "max_dps": 141.2625,
                         "bullet_dmg": 10.8,
-                        "bullet_dmg_max": 22.042,
+                        "bullet_dmg_max": 22.602,
                         "clip_size": 20,
                         "full_clip_sec": 3.2,
                         "reload_time": 2.585,
@@ -4562,7 +4562,7 @@
             "melee_damage_per_lvl": 1.58
         },
         "vitality": {
-            "hp": 780,
+            "hp": 715,
             "hp_regen": 2,
             "hp_per_lvl": 51,
             "bullet_resist": 0,
@@ -4586,16 +4586,16 @@
             "weapon_power": 0,
             "reload_speed": 1,
             "power_scale": 1,
-            "bullet_dmg_per_lvl": 0.275,
+            "bullet_dmg_per_lvl": 0.289,
             "attack_range_per_level": 0,
             "set": {
                 "citadel_weapon_vampirebat_set": {
                     "can_zoom": true,
                     "damage": {
                         "dps": 29.0079,
-                        "max_dps": 44.2857,
+                        "max_dps": 45.0635,
                         "bullet_dmg": 7.31,
-                        "bullet_dmg_max": 11.16,
+                        "bullet_dmg_max": 11.355999999999998,
                         "clip_size": 12,
                         "full_clip_sec": 3.024,
                         "reload_time": 1.7,
@@ -4668,9 +4668,9 @@
             "melee_damage_per_lvl": 1.58
         },
         "vitality": {
-            "hp": 660,
-            "hp_regen": 2,
-            "hp_per_lvl": 27,
+            "hp": 605,
+            "hp_regen": 1.5,
+            "hp_per_lvl": 29,
             "bullet_resist": 0,
             "spirit_resist": 0,
             "bullet_resist_per_level": 0,
@@ -4692,16 +4692,16 @@
             "weapon_power": 0,
             "reload_speed": 1,
             "power_scale": 1,
-            "bullet_dmg_per_lvl": 0.49,
+            "bullet_dmg_per_lvl": 0.515,
             "attack_range_per_level": 0,
             "set": {
                 "citadel_weapon_drifter_set": {
                     "can_zoom": true,
                     "damage": {
                         "dps": 136.7347,
-                        "max_dps": 183.4014,
+                        "max_dps": 185.7823,
                         "bullet_dmg": 20.1,
-                        "bullet_dmg_max": 26.96,
+                        "bullet_dmg_max": 27.310000000000002,
                         "clip_size": 12,
                         "full_clip_sec": 5.292,
                         "reload_time": 2.444,
@@ -4772,9 +4772,9 @@
             "melee_damage_per_lvl": 1.58
         },
         "vitality": {
-            "hp": 755,
+            "hp": 690,
             "hp_regen": 3.5,
-            "hp_per_lvl": 41,
+            "hp_per_lvl": 43,
             "bullet_resist": 0,
             "spirit_resist": 0,
             "bullet_resist_per_level": 0,
@@ -4878,9 +4878,9 @@
             "melee_damage_per_lvl": 1.7
         },
         "vitality": {
-            "hp": 820,
+            "hp": 750,
             "hp_regen": 2,
-            "hp_per_lvl": 43,
+            "hp_per_lvl": 45,
             "bullet_resist": 0,
             "spirit_resist": 0,
             "bullet_resist_per_level": 0,
@@ -4907,16 +4907,16 @@
             "weapon_power": 0,
             "reload_speed": 1,
             "power_scale": 1,
-            "bullet_dmg_per_lvl": 0.26,
+            "bullet_dmg_per_lvl": 0.273,
             "attack_range_per_level": 0,
             "set": {
                 "citadel_weapon_frank_set2": {
                     "can_zoom": true,
                     "damage": {
                         "dps": 60.6061,
-                        "max_dps": 78.9899,
+                        "max_dps": 79.9091,
                         "bullet_dmg": 12,
-                        "bullet_dmg_max": 15.64,
+                        "bullet_dmg_max": 15.822,
                         "clip_size": 24,
                         "full_clip_sec": 4.752000000000001,
                         "reload_time": 2.4,
@@ -4989,9 +4989,9 @@
             "melee_damage_per_lvl": 1.58
         },
         "vitality": {
-            "hp": 800,
+            "hp": 735,
             "hp_regen": 1.5,
-            "hp_per_lvl": 34,
+            "hp_per_lvl": 36,
             "bullet_resist": 0,
             "spirit_resist": 0,
             "bullet_resist_per_level": 0,
@@ -5017,16 +5017,16 @@
             "weapon_power": 0,
             "reload_speed": 1,
             "power_scale": 1,
-            "bullet_dmg_per_lvl": 0.61,
+            "bullet_dmg_per_lvl": 0.641,
             "attack_range_per_level": 0,
             "set": {
                 "citadel_weapon_bookworm_set2": {
                     "can_zoom": true,
                     "damage": {
                         "dps": 64,
-                        "max_dps": 81.08,
+                        "max_dps": 81.948,
                         "bullet_dmg": 32,
-                        "bullet_dmg_max": 40.54,
+                        "bullet_dmg_max": 40.974000000000004,
                         "clip_size": 14,
                         "full_clip_sec": 7,
                         "reload_time": 2.5,
@@ -5099,9 +5099,9 @@
             "melee_damage_per_lvl": 1.2
         },
         "vitality": {
-            "hp": 680,
+            "hp": 625,
             "hp_regen": 2,
-            "hp_per_lvl": 31,
+            "hp_per_lvl": 33,
             "bullet_resist": 0,
             "spirit_resist": 0,
             "bullet_resist_per_level": 0,
@@ -5127,16 +5127,16 @@
             "weapon_power": 0,
             "reload_speed": 1,
             "power_scale": 1,
-            "bullet_dmg_per_lvl": 0.495,
+            "bullet_dmg_per_lvl": 0.52,
             "attack_range_per_level": 0,
             "set": {
                 "citadel_weapon_boho_set": {
                     "can_zoom": true,
                     "damage": {
                         "dps": 55,
-                        "max_dps": 124.3,
+                        "max_dps": 127.8,
                         "bullet_dmg": 5.5,
-                        "bullet_dmg_max": 12.43,
+                        "bullet_dmg_max": 12.780000000000001,
                         "clip_size": 30,
                         "full_clip_sec": 3,
                         "reload_time": 2.5,
@@ -5211,7 +5211,7 @@
         "vitality": {
             "hp": 705,
             "hp_regen": 2,
-            "hp_per_lvl": 62,
+            "hp_per_lvl": 64,
             "bullet_resist": 0,
             "spirit_resist": 0,
             "bullet_resist_per_level": 0,
@@ -5233,16 +5233,16 @@
             "weapon_power": 0,
             "reload_speed": 1,
             "power_scale": 1,
-            "bullet_dmg_per_lvl": 1.25,
+            "bullet_dmg_per_lvl": 1.313,
             "attack_range_per_level": 0,
             "set": {
                 "citadel_weapon_doorman_set": {
                     "can_zoom": true,
                     "damage": {
                         "dps": 38.0952,
-                        "max_dps": 65.873,
+                        "max_dps": 67.273,
                         "bullet_dmg": 24,
-                        "bullet_dmg_max": 41.5,
+                        "bullet_dmg_max": 42.382,
                         "clip_size": 8,
                         "full_clip_sec": 5.04,
                         "reload_time": 2.4,
@@ -5315,9 +5315,9 @@
             "melee_damage_per_lvl": 1.58
         },
         "vitality": {
-            "hp": 755,
+            "hp": 690,
             "hp_regen": 1,
-            "hp_per_lvl": 42,
+            "hp_per_lvl": 44,
             "bullet_resist": 0,
             "spirit_resist": 0,
             "bullet_resist_per_level": 0,
@@ -5339,16 +5339,16 @@
             "weapon_power": 0,
             "reload_speed": 1,
             "power_scale": 1,
-            "bullet_dmg_per_lvl": 0.44,
+            "bullet_dmg_per_lvl": 0.462,
             "attack_range_per_level": 0,
             "set": {
                 "citadel_weapon_skyrunner_set": {
                     "can_zoom": false,
                     "damage": {
                         "dps": 52.9101,
-                        "max_dps": 118.0952,
+                        "max_dps": 121.3545,
                         "bullet_dmg": 5,
-                        "bullet_dmg_max": 11.16,
+                        "bullet_dmg_max": 11.468,
                         "clip_size": 36,
                         "full_clip_sec": 3.4019999999999997,
                         "reload_time": 3.1,
@@ -5421,7 +5421,7 @@
             "melee_damage_per_lvl": 1.58
         },
         "vitality": {
-            "hp": 780,
+            "hp": 715,
             "hp_regen": 2,
             "hp_per_lvl": 51,
             "bullet_resist": 0,
@@ -5445,16 +5445,16 @@
             "weapon_power": 0,
             "reload_speed": 1,
             "power_scale": 1,
-            "bullet_dmg_per_lvl": 0.275,
+            "bullet_dmg_per_lvl": 0.289,
             "attack_range_per_level": 0,
             "set": {
                 "citadel_weapon_swan_set": {
                     "can_zoom": true,
                     "damage": {
                         "dps": 32.8407,
-                        "max_dps": 45.4844,
+                        "max_dps": 46.1281,
                         "bullet_dmg": 10,
-                        "bullet_dmg_max": 13.850000000000001,
+                        "bullet_dmg_max": 14.046,
                         "clip_size": 8,
                         "full_clip_sec": 2.436,
                         "reload_time": 2.5,
@@ -5527,7 +5527,7 @@
             "melee_damage_per_lvl": 1.58
         },
         "vitality": {
-            "hp": 780,
+            "hp": 715,
             "hp_regen": 2,
             "hp_per_lvl": 61,
             "bullet_resist": 0,
@@ -5551,16 +5551,16 @@
             "weapon_power": 0,
             "reload_speed": 1,
             "power_scale": 1,
-            "bullet_dmg_per_lvl": 0.127,
+            "bullet_dmg_per_lvl": 0.133,
             "attack_range_per_level": 0,
             "set": {
                 "citadel_weapon_punkgoat_set": {
                     "can_zoom": true,
                     "damage": {
                         "dps": 74.1176,
-                        "max_dps": 95.0353,
+                        "max_dps": 96.0235,
                         "bullet_dmg": 6.3,
-                        "bullet_dmg_max": 8.078,
+                        "bullet_dmg_max": 8.161999999999999,
                         "clip_size": 30,
                         "full_clip_sec": 2.5500000000000003,
                         "reload_time": 2.9,
@@ -5633,9 +5633,9 @@
             "melee_damage_per_lvl": 1.58
         },
         "vitality": {
-            "hp": 820,
+            "hp": 750,
             "hp_regen": 2,
-            "hp_per_lvl": 53,
+            "hp_per_lvl": 55,
             "bullet_resist": 0,
             "spirit_resist": 0,
             "bullet_resist_per_level": 0,
@@ -5657,16 +5657,16 @@
             "weapon_power": 0,
             "reload_speed": 1,
             "power_scale": 1,
-            "bullet_dmg_per_lvl": 0.25,
+            "bullet_dmg_per_lvl": 0.263,
             "attack_range_per_level": 0,
             "set": {
                 "citadel_weapon_graf_set": {
                     "can_zoom": true,
                     "damage": {
                         "dps": 61.1111,
-                        "max_dps": 100,
+                        "max_dps": 102.0222,
                         "bullet_dmg": 5.5,
-                        "bullet_dmg_max": 9,
+                        "bullet_dmg_max": 9.182,
                         "clip_size": 30,
                         "full_clip_sec": 2.7,
                         "reload_time": 2.5,
@@ -5763,16 +5763,16 @@
             "weapon_power": 0,
             "reload_speed": 1,
             "power_scale": 1,
-            "bullet_dmg_per_lvl": 0.18,
+            "bullet_dmg_per_lvl": 0.189,
             "attack_range_per_level": 0,
             "set": {
                 "citadel_weapon_fortuna_set": {
                     "can_zoom": true,
                     "damage": {
                         "dps": 61.1111,
-                        "max_dps": 89.1111,
+                        "max_dps": 90.5111,
                         "bullet_dmg": 5.5,
-                        "bullet_dmg_max": 8.02,
+                        "bullet_dmg_max": 8.146,
                         "clip_size": 30,
                         "full_clip_sec": 2.7,
                         "reload_time": 2.5,
@@ -5873,28 +5873,28 @@
             "weapon_power": 0,
             "reload_speed": 1,
             "power_scale": 1,
-            "bullet_dmg_per_lvl": 0.052,
+            "bullet_dmg_per_lvl": 0.055,
             "attack_range_per_level": 0,
             "set": {
                 "citadel_weapon_necro_set": {
                     "can_zoom": true,
                     "damage": {
-                        "dps": 35.2941,
-                        "max_dps": 42.4314,
+                        "dps": 33.4884,
+                        "max_dps": 40.6512,
                         "bullet_dmg": 3.6,
-                        "bullet_dmg_max": 4.328,
+                        "bullet_dmg_max": 4.37,
                         "clip_size": 40,
-                        "full_clip_sec": 4.08,
+                        "full_clip_sec": 4.3,
                         "reload_time": 2.8,
                         "reload_time_single_delay": 0
                     },
                     "bullet": {
-                        "cycle_time": 0.102,
+                        "cycle_time": 0.1075,
                         "radius": 3,
                         "speed": 25000,
                         "lifetime": 2,
                         "num_per_shot": 1,
-                        "num_per_sec": 9.803921568627452,
+                        "num_per_sec": 9.30232558139535,
                         "gravity_scale": 0,
                         "burst_amount": 1,
                         "burst_cycle_time": 0,
@@ -5955,16 +5955,16 @@
             "melee_damage_per_lvl": 1.58
         },
         "vitality": {
-            "hp": 730,
+            "hp": 670,
             "hp_regen": 1,
-            "hp_per_lvl": 35,
+            "hp_per_lvl": 37,
             "bullet_resist": 0,
             "spirit_resist": 0,
             "bullet_resist_per_level": 0,
             "spirit_resist_per_level": 0
         },
         "mobility": {
-            "move_speed": 6.7,
+            "move_speed": 6.5,
             "sprint_speed": 2.2,
             "crouch_speed": 4.75,
             "move_acceleration": 4,
@@ -5979,16 +5979,16 @@
             "weapon_power": 0,
             "reload_speed": 1,
             "power_scale": 1,
-            "bullet_dmg_per_lvl": 0.825,
+            "bullet_dmg_per_lvl": 0.866,
             "attack_range_per_level": 0,
             "set": {
                 "citadel_weapon_fencer_set": {
                     "can_zoom": true,
                     "damage": {
                         "dps": 48.6842,
-                        "max_dps": 79.0789,
+                        "max_dps": 80.5895,
                         "bullet_dmg": 18.5,
-                        "bullet_dmg_max": 30.049999999999997,
+                        "bullet_dmg_max": 30.624000000000002,
                         "clip_size": 15,
                         "full_clip_sec": 5.699999999999999,
                         "reload_time": 2.5,
@@ -6061,9 +6061,9 @@
             "melee_damage_per_lvl": 1.58
         },
         "vitality": {
-            "hp": 770,
+            "hp": 705,
             "hp_regen": 1,
-            "hp_per_lvl": 45,
+            "hp_per_lvl": 47,
             "bullet_resist": 0,
             "spirit_resist": 0,
             "bullet_resist_per_level": 0,
@@ -6085,16 +6085,16 @@
             "weapon_power": 0,
             "reload_speed": 1,
             "power_scale": 1,
-            "bullet_dmg_per_lvl": 0.34,
+            "bullet_dmg_per_lvl": 0.357,
             "attack_range_per_level": 0,
             "set": {
                 "ability_familiar_primary_weapon_bubblegun": {
                     "can_zoom": true,
                     "damage": {
                         "dps": 61.5385,
-                        "max_dps": 79.8462,
+                        "max_dps": 80.7615,
                         "bullet_dmg": 16,
-                        "bullet_dmg_max": 20.76,
+                        "bullet_dmg_max": 20.997999999999998,
                         "clip_size": 13,
                         "full_clip_sec": 3.3800000000000003,
                         "reload_time": 2,
@@ -6167,9 +6167,9 @@
             "melee_damage_per_lvl": 1.58
         },
         "vitality": {
-            "hp": 680,
+            "hp": 625,
             "hp_regen": 2,
-            "hp_per_lvl": 28,
+            "hp_per_lvl": 30,
             "bullet_resist": 0,
             "spirit_resist": 0,
             "bullet_resist_per_level": 0,
@@ -6191,16 +6191,16 @@
             "weapon_power": 0,
             "reload_speed": 1,
             "power_scale": 1,
-            "bullet_dmg_per_lvl": 0.117,
+            "bullet_dmg_per_lvl": 0.123,
             "attack_range_per_level": 0,
             "set": {
                 "citadel_weapon_werewolf_rifle": {
                     "can_zoom": true,
                     "damage": {
                         "dps": 42,
-                        "max_dps": 55.4894,
+                        "max_dps": 56.1812,
                         "bullet_dmg": 5.1,
-                        "bullet_dmg_max": 6.7379999999999995,
+                        "bullet_dmg_max": 6.821999999999999,
                         "clip_size": 7,
                         "full_clip_sec": 5.95,
                         "reload_time": 0.3,
@@ -6273,9 +6273,9 @@
             "melee_damage_per_lvl": 1.58
         },
         "vitality": {
-            "hp": 830,
+            "hp": 760,
             "hp_regen": 3,
-            "hp_per_lvl": 31,
+            "hp_per_lvl": 33,
             "bullet_resist": 0,
             "spirit_resist": 0,
             "bullet_resist_per_level": 0,
@@ -6297,16 +6297,16 @@
             "weapon_power": 0,
             "reload_speed": 1,
             "power_scale": 1,
-            "bullet_dmg_per_lvl": 0.82,
+            "bullet_dmg_per_lvl": 0.861,
             "attack_range_per_level": 0,
             "set": {
                 "citadel_weapon_unicorn_set": {
                     "can_zoom": true,
                     "damage": {
                         "dps": 31.0345,
-                        "max_dps": 50.8276,
+                        "max_dps": 51.8172,
                         "bullet_dmg": 18,
-                        "bullet_dmg_max": 29.479999999999997,
+                        "bullet_dmg_max": 30.054000000000002,
                         "clip_size": 8,
                         "full_clip_sec": 4.64,
                         "reload_time": 2,
@@ -6379,9 +6379,9 @@
             "melee_damage_per_lvl": 1.58
         },
         "vitality": {
-            "hp": 690,
+            "hp": 630,
             "hp_regen": 1,
-            "hp_per_lvl": 33,
+            "hp_per_lvl": 35,
             "bullet_resist": 0,
             "spirit_resist": 0,
             "bullet_resist_per_level": 0,
@@ -6403,16 +6403,16 @@
             "weapon_power": 0,
             "reload_speed": 1,
             "power_scale": 1,
-            "bullet_dmg_per_lvl": 0.124929,
+            "bullet_dmg_per_lvl": 0.131175,
             "attack_range_per_level": 0,
             "set": {
                 "citadel_weapon_druid_set": {
                     "can_zoom": true,
                     "damage": {
                         "dps": 58.2011,
-                        "max_dps": 76.7091,
+                        "max_dps": 77.6344,
                         "bullet_dmg": 5.5,
-                        "bullet_dmg_max": 7.249006,
+                        "bullet_dmg_max": 7.33645,
                         "clip_size": 30,
                         "full_clip_sec": 2.835,
                         "reload_time": 2.5,
@@ -6485,7 +6485,7 @@
             "melee_damage_per_lvl": 1.58
         },
         "vitality": {
-            "hp": 780,
+            "hp": 715,
             "hp_regen": 2,
             "hp_per_lvl": 41,
             "bullet_resist": 0,
@@ -6509,16 +6509,16 @@
             "weapon_power": 0,
             "reload_speed": 1,
             "power_scale": 1,
-            "bullet_dmg_per_lvl": 0.42,
+            "bullet_dmg_per_lvl": 0.441,
             "attack_range_per_level": 0,
             "set": {
                 "ability_deadpack_primary_weapon_charge": {
                     "can_zoom": true,
                     "damage": {
                         "dps": 60,
-                        "max_dps": 83.52,
+                        "max_dps": 84.696,
                         "bullet_dmg": 15,
-                        "bullet_dmg_max": 20.88,
+                        "bullet_dmg_max": 21.174,
                         "clip_size": 14,
                         "full_clip_sec": 3.5,
                         "reload_time": 3.2,
@@ -6591,9 +6591,9 @@
             "melee_damage_per_lvl": 1.58
         },
         "vitality": {
-            "hp": 730,
+            "hp": 670,
             "hp_regen": 3.25,
-            "hp_per_lvl": 39,
+            "hp_per_lvl": 41,
             "bullet_resist": 0,
             "spirit_resist": 0,
             "bullet_resist_per_level": 0,
@@ -6615,16 +6615,16 @@
             "weapon_power": 0,
             "reload_speed": 1,
             "power_scale": 1,
-            "bullet_dmg_per_lvl": 0.07,
+            "bullet_dmg_per_lvl": 0.074,
             "attack_range_per_level": 0,
             "set": {
                 "citadel_weapon_opera_set": {
                     "can_zoom": true,
                     "damage": {
                         "dps": 61.1111,
-                        "max_dps": 72,
+                        "max_dps": 72.6222,
                         "bullet_dmg": 5.5,
-                        "bullet_dmg_max": 6.48,
+                        "bullet_dmg_max": 6.536,
                         "clip_size": 30,
                         "full_clip_sec": 2.7,
                         "reload_time": 2.5,
@@ -6697,7 +6697,7 @@
             "melee_damage_per_lvl": 1.58
         },
         "vitality": {
-            "hp": 780,
+            "hp": 715,
             "hp_regen": 2,
             "hp_per_lvl": 66,
             "bullet_resist": 0,
@@ -6721,7 +6721,7 @@
             "weapon_power": 0,
             "reload_speed": 1,
             "power_scale": 1,
-            "bullet_dmg_per_lvl": 0.043,
+            "bullet_dmg_per_lvl": 0.045,
             "attack_range_per_level": 0,
             "set": {
                 "citadel_weapon_testhero_set": {
@@ -6730,7 +6730,7 @@
                         "dps": 0,
                         "max_dps": 0,
                         "bullet_dmg": 0,
-                        "bullet_dmg_max": 0.602,
+                        "bullet_dmg_max": 0.63,
                         "clip_size": 0,
                         "full_clip_sec": 0,
                         "reload_time": 0,
@@ -6813,16 +6813,16 @@
             "weapon_power": 0,
             "reload_speed": 1,
             "power_scale": 1,
-            "bullet_dmg_per_lvl": 0.144,
+            "bullet_dmg_per_lvl": 0.151,
             "attack_range_per_level": 0,
             "set": {
                 "citadel_weapon_ratking_set": {
                     "can_zoom": true,
                     "damage": {
                         "dps": 58,
-                        "max_dps": 78.16,
+                        "max_dps": 79.14,
                         "bullet_dmg": 5.8,
-                        "bullet_dmg_max": 7.816,
+                        "bullet_dmg_max": 7.914,
                         "clip_size": 26,
                         "full_clip_sec": 5.2,
                         "reload_time": 2.8,
@@ -6895,9 +6895,9 @@
             "melee_damage_per_lvl": 1.58
         },
         "vitality": {
-            "hp": 800,
+            "hp": 735,
             "hp_regen": 2,
-            "hp_per_lvl": 50,
+            "hp_per_lvl": 52,
             "bullet_resist": 0,
             "spirit_resist": 0,
             "bullet_resist_per_level": 0,
@@ -6919,16 +6919,16 @@
             "weapon_power": 0,
             "reload_speed": 1,
             "power_scale": 1,
-            "bullet_dmg_per_lvl": 0.4,
+            "bullet_dmg_per_lvl": 0.42,
             "attack_range_per_level": 0,
             "set": {
                 "citadel_weapon_chessmaster_shotgun": {
                     "can_zoom": false,
                     "damage": {
                         "dps": 50,
-                        "max_dps": 61.2,
+                        "max_dps": 61.76,
                         "bullet_dmg": 25,
-                        "bullet_dmg_max": 30.6,
+                        "bullet_dmg_max": 30.88,
                         "clip_size": 8,
                         "full_clip_sec": 4,
                         "reload_time": 3,
@@ -7001,9 +7001,9 @@
             "melee_damage_per_lvl": 1.58
         },
         "vitality": {
-            "hp": 780,
+            "hp": 715,
             "hp_regen": 2,
-            "hp_per_lvl": 40,
+            "hp_per_lvl": 42,
             "bullet_resist": 0,
             "spirit_resist": 0,
             "bullet_resist_per_level": 0,
@@ -7029,16 +7029,16 @@
             "weapon_power": 0,
             "reload_speed": 1,
             "power_scale": 1,
-            "bullet_dmg_per_lvl": 0.55,
+            "bullet_dmg_per_lvl": 0.578,
             "attack_range_per_level": 0,
             "set": {
                 "citadel_weapon_artist_set": {
                     "can_zoom": false,
                     "damage": {
                         "dps": 46.1538,
-                        "max_dps": 58,
+                        "max_dps": 58.6031,
                         "bullet_dmg": 30,
-                        "bullet_dmg_max": 37.7,
+                        "bullet_dmg_max": 38.092,
                         "clip_size": 15,
                         "full_clip_sec": 9.75,
                         "reload_time": 2.7,
@@ -7111,9 +7111,9 @@
             "melee_damage_per_lvl": 1.2
         },
         "vitality": {
-            "hp": 710,
+            "hp": 650,
             "hp_regen": 2,
-            "hp_per_lvl": 34,
+            "hp_per_lvl": 36,
             "bullet_resist": 0,
             "spirit_resist": 0,
             "bullet_resist_per_level": 0,
@@ -7135,16 +7135,16 @@
             "weapon_power": 0,
             "reload_speed": 1,
             "power_scale": 1,
-            "bullet_dmg_per_lvl": 0.37436,
+            "bullet_dmg_per_lvl": 0.39308,
             "attack_range_per_level": 0,
             "set": {
                 "citadel_weapon_nurse_set": {
                     "can_zoom": true,
                     "damage": {
                         "dps": 38.0053,
-                        "max_dps": 51.7975,
+                        "max_dps": 52.4872,
                         "bullet_dmg": 14.442,
-                        "bullet_dmg_max": 19.68304,
+                        "bullet_dmg_max": 19.94512,
                         "clip_size": 11,
                         "full_clip_sec": 4.18,
                         "reload_time": 1.9,
@@ -7153,7 +7153,7 @@
                     "bullet": {
                         "cycle_time": 0.38,
                         "radius": 10,
-                        "speed": 20000,
+                        "speed": 14000,
                         "lifetime": 2,
                         "num_per_shot": 1,
                         "num_per_sec": 2.6315789473684212,
@@ -7217,9 +7217,9 @@
             "melee_damage_per_lvl": 1.58
         },
         "vitality": {
-            "hp": 730,
+            "hp": 670,
             "hp_regen": 0,
-            "hp_per_lvl": 32,
+            "hp_per_lvl": 34,
             "bullet_resist": 0,
             "spirit_resist": 0,
             "bullet_resist_per_level": 0,
@@ -7241,16 +7241,16 @@
             "weapon_power": 0,
             "reload_speed": 1,
             "power_scale": 1,
-            "bullet_dmg_per_lvl": 0.41,
+            "bullet_dmg_per_lvl": 0.431,
             "attack_range_per_level": 0,
             "set": {
                 "citadel_weapon_baba_set": {
                     "can_zoom": true,
                     "damage": {
                         "dps": 85.1613,
-                        "max_dps": 140.7097,
+                        "max_dps": 143.5548,
                         "bullet_dmg": 8.8,
-                        "bullet_dmg_max": 14.54,
+                        "bullet_dmg_max": 14.834,
                         "clip_size": 15,
                         "full_clip_sec": 4.6499999999999995,
                         "reload_time": 2.5,
@@ -7258,7 +7258,7 @@
                     },
                     "bullet": {
                         "cycle_time": 0.31,
-                        "radius": 7,
+                        "radius": 8.5,
                         "speed": 7000,
                         "lifetime": 2,
                         "num_per_shot": 3,
@@ -7305,9 +7305,9 @@
                         "shot_index_recovery_time_factor": 0.25
                     },
                     "spread": {
-                        "spread": 0,
+                        "spread": 0.25,
                         "standing_spread": 1.5,
-                        "pellet_spread": 0,
+                        "pellet_spread": 1.6,
                         "penalty_per_shot": 1,
                         "penalty_decay_delay": 0,
                         "penalty_decay": 2
@@ -7323,16 +7323,16 @@
             "melee_damage_per_lvl": 0.63
         },
         "vitality": {
-            "hp": 780,
+            "hp": 715,
             "hp_regen": 2.5,
-            "hp_per_lvl": 45,
+            "hp_per_lvl": 47,
             "bullet_resist": -7,
             "spirit_resist": 8,
             "bullet_resist_per_level": 0,
             "spirit_resist_per_level": 0
         },
         "mobility": {
-            "move_speed": 6.5,
+            "move_speed": 6.4,
             "sprint_speed": 1.6,
             "crouch_speed": 4.75,
             "move_acceleration": 4,
@@ -7341,7 +7341,7 @@
         },
         "scaling_stats": {
             "tech_power": {
-                "tech_armor_damage_reduction": 0.05
+                "tech_armor_damage_reduction": 0.02
             }
         }
     }

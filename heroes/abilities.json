@@ -41,8 +41,8 @@
                     "debuff_duration": 8,
                     "damage": 40,
                     "height_off_ground": 50,
-                    "growth_per_meter": "0.5m",
-                    "initial_width": "1m",
+                    "growth_per_meter": "0.475m",
+                    "initial_width": "1.5m",
                     "slow_duration": 4,
                     "slow_percent": 28
                 },
@@ -597,7 +597,8 @@
                     "no_target",
                     "movement",
                     "require_ability_button_to_cancel",
-                    "deactivate_crouch_toggle_on_cast"
+                    "deactivate_crouch_toggle_on_cast",
+                    "flying"
                 ],
                 "cooldown": 42,
                 "duration": 13,
@@ -798,9 +799,9 @@
                 "charge_cooldown": -1,
                 "channel_move_speed": -1,
                 "special_props": {
-                    "self_damage_pct": 30,
-                    "damage": 90,
-                    "arming_duration": 0.65,
+                    "self_damage_pct": 50,
+                    "damage": 85,
+                    "arming_duration": 0.8,
                     "beep_sound_interval_bias": 0.55,
                     "beep_sound_max_frequency": 0.1,
                     "beep_sound_buildup_count": 4
@@ -816,7 +817,7 @@
                     [
                         {
                             "property": "damage",
-                            "value": 50
+                            "value": 45
                         },
                         {
                             "property": "radius",
@@ -1308,7 +1309,7 @@
                     "card_resource_per_bullet_crit": 6,
                     "card_resource_per_light_melee": 10,
                     "card_resource_per_heavy_melee": 25,
-                    "card_resource_gen_pct_scale": 85,
+                    "card_resource_gen_pct_scale": 68,
                     "projectile_origin_height_offset": 50,
                     "club_slow_percent": 24,
                     "club_slow_duration": 3,
@@ -1467,7 +1468,7 @@
                     [
                         {
                             "property": "magic_damage_per_bullet",
-                            "value": 0.045,
+                            "value": 0.03,
                             "upgrade_type": "add_to_scale"
                         },
                         {
@@ -2049,7 +2050,7 @@
                         },
                         {
                             "property": "max_bonus_bullet_damage",
-                            "value": 55,
+                            "value": 40,
                             "upgrade_type": "add_to_scale"
                         }
                     ]
@@ -2519,7 +2520,7 @@
                     [
                         {
                             "property": "bonus_spirit_pct",
-                            "value": 35
+                            "value": 30
                         },
                         {
                             "property": "bonus_spirit",
@@ -2543,7 +2544,7 @@
                     "dont_aim_facing_enemy",
                     "require_ability_button_to_cancel"
                 ],
-                "cooldown": 28,
+                "cooldown": 29,
                 "duration": 5,
                 "unit_target_limit": 1,
                 "charge_cooldown": -1,
@@ -2559,7 +2560,7 @@
                     "max_slow_percent": 16,
                     "max_fire_rate_slow_percent": 20,
                     "max_ground_dash_reduction_percent": -18,
-                    "max_slow_time": 2,
+                    "max_slow_time": 2.5,
                     "ice_beam_buildup_proc_duration": 2,
                     "slow_duration": 0.6,
                     "beam_split": "0m"
@@ -2582,7 +2583,7 @@
                         },
                         {
                             "property": "dps",
-                            "value": 0.6,
+                            "value": 0.5,
                             "upgrade_type": "add_to_scale"
                         }
                     ],
@@ -3610,11 +3611,11 @@
                     [
                         {
                             "property": "cooldown_refund_percent",
-                            "value": 50
+                            "value": 60
                         },
                         {
                             "property": "impact_damage",
-                            "value": 90
+                            "value": 100
                         }
                     ]
                 ]
@@ -3834,7 +3835,8 @@
                     "no_target",
                     "allow_alt_cast",
                     "movement",
-                    "deactivate_crouch_toggle_on_cast"
+                    "deactivate_crouch_toggle_on_cast",
+                    "flying"
                 ],
                 "cooldown": 25,
                 "duration": 4,
@@ -4372,8 +4374,8 @@
                     ],
                     [
                         {
-                            "property": "tech_armor_damage_reduction",
-                            "value": -4
+                            "property": "impact_damage",
+                            "value": 50
                         },
                         {
                             "property": "dash_range",
@@ -4382,8 +4384,8 @@
                     ],
                     [
                         {
-                            "property": "impact_damage",
-                            "value": 50
+                            "property": "tech_armor_damage_reduction",
+                            "value": -4
                         },
                         {
                             "property": "cooldown_reduction_on_hit",
@@ -4515,7 +4517,7 @@
                     [
                         {
                             "property": "enemy_health_percent",
-                            "value": 10
+                            "value": 8
                         }
                     ]
                 ]
@@ -4690,18 +4692,18 @@
                     ],
                     [
                         {
-                            "property": "ability_cooldown",
-                            "value": -25
+                            "property": "stun_duration",
+                            "value": 0.75
                         }
                     ],
                     [
                         {
-                            "property": "stun_duration",
-                            "value": 0.75
+                            "property": "ability_cooldown",
+                            "value": -25
                         },
                         {
                             "property": "damage",
-                            "value": 1.5,
+                            "value": 1.2,
                             "upgrade_type": "add_to_scale"
                         }
                     ]
@@ -4724,7 +4726,8 @@
                     "movement",
                     "require_ability_button_to_cancel",
                     "can_set_quick_cast",
-                    "deactivate_crouch_toggle_on_cast"
+                    "deactivate_crouch_toggle_on_cast",
+                    "flying"
                 ],
                 "cooldown": 100,
                 "duration": 21,
@@ -4748,6 +4751,16 @@
                 "upgrades": [
                     [
                         {
+                            "property": "slow_percent",
+                            "value": 32
+                        },
+                        {
+                            "property": "debuff_duration",
+                            "value": 3
+                        }
+                    ],
+                    [
+                        {
                             "property": "air_drop_bullet_shield",
                             "value": 300
                         },
@@ -4755,16 +4768,6 @@
                             "property": "air_drop_bullet_shield",
                             "value": 0.7,
                             "upgrade_type": "add_to_scale"
-                        }
-                    ],
-                    [
-                        {
-                            "property": "slow_percent",
-                            "value": 32
-                        },
-                        {
-                            "property": "debuff_duration",
-                            "value": 3
                         }
                     ],
                     [
@@ -5125,6 +5128,10 @@
                         {
                             "property": "move_speed_bonus_pct",
                             "value": 20
+                        },
+                        {
+                            "property": "combat_barrier",
+                            "value": 50
                         }
                     ],
                     [
@@ -5230,8 +5237,8 @@
                 "special_props": {
                     "pulse_interval": 0.5,
                     "pulse_d_p_s": 70,
-                    "health_steal_pct_hero": 75,
-                    "health_steal_pct": 10,
+                    "health_steal_pct_hero": 90,
+                    "health_steal_pct": 15,
                     "cone_angle": 115,
                     "bonus_move_speed": "0m",
                     "bullet_resist": 50,
@@ -8088,7 +8095,8 @@
                     "can_cast_on_zipline",
                     "castable_while_busy",
                     "require_ability_button_to_cancel",
-                    "can_cancel_during_cast_delay"
+                    "can_cancel_during_cast_delay",
+                    "allow_alt_cast"
                 ],
                 "cooldown": 140,
                 "unit_target_limit": 1,
@@ -10127,7 +10135,7 @@
                     [
                         {
                             "property": "magic_damage_per_bullet",
-                            "value": 0.045,
+                            "value": 0.03,
                             "upgrade_type": "add_to_scale"
                         },
                         {
@@ -10326,7 +10334,7 @@
                         },
                         {
                             "property": "ability_cast_range",
-                            "value": "4m"
+                            "value": "3m"
                         }
                     ]
                 ]
@@ -10378,6 +10386,11 @@
                         {
                             "property": "bonus_damage",
                             "value": 45
+                        },
+                        {
+                            "property": "bonus_damage",
+                            "value": 0.35,
+                            "upgrade_type": "add_to_scale"
                         }
                     ],
                     [
@@ -10833,7 +10846,7 @@
                     "displays_damage_impact",
                     "dont_interrupt_slide_on_cast"
                 ],
-                "cooldown": 23,
+                "cooldown": 20,
                 "cast_range": "10m",
                 "unit_target_limit": 99,
                 "cast_delay": 0.25,
@@ -10952,7 +10965,8 @@
                     "displays_damage_impact",
                     "cannot_cancel_during_channel",
                     "dont_interrupt_slide_on_cast",
-                    "refund_half_cooldown_on_channel_interrupt"
+                    "refund_half_cooldown_on_channel_interrupt",
+                    "counts_as_ability_use"
                 ],
                 "cooldown": 160,
                 "duration": 15,
@@ -11753,7 +11767,8 @@
                     "no_target",
                     "movement",
                     "require_ability_button_to_cancel",
-                    "deactivate_crouch_toggle_on_cast"
+                    "deactivate_crouch_toggle_on_cast",
+                    "flying"
                 ],
                 "cooldown": 5,
                 "duration": 13,
@@ -13474,7 +13489,7 @@
                     "show_cast_range_as_sat_sphere_while_casting",
                     "movement"
                 ],
-                "cooldown": 12,
+                "cooldown": 11,
                 "unit_target_limit": 1,
                 "cast_delay": 0.5,
                 "charge_cooldown": -1,
@@ -13536,16 +13551,17 @@
                 "behaviors": [
                     "channelled",
                     "no_target",
-                    "displays_damage_impact"
+                    "displays_damage_impact",
+                    "castable_while_busy"
                 ],
                 "cooldown": 22,
+                "cast_range": "35m",
                 "unit_target_limit": 1,
                 "channel_time": 0.8,
                 "charge_cooldown": -1,
                 "channel_move_speed": -1,
                 "special_props": {
                     "dash_speed": 3000,
-                    "dash_range": "35m",
                     "side_move_speed": -100,
                     "turn_rate_max": 10,
                     "dash_radius": "2.2m",
@@ -13555,32 +13571,30 @@
                     "slash_cone_angle": 90,
                     "slash_radius": "6m",
                     "slash_half_width": "1m",
-                    "slow_duration": 4,
-                    "slow_percent": 40,
+                    "slow_duration": 2,
+                    "slow_percent": 50,
                     "ability_lifesteal_percent_hero": 50,
-                    "stun_duration": 1.5,
                     "damping_factor": 0.5,
                     "lift_height": 240,
                     "move_speed_max": "4m",
-                    "melee_resist_reduction": -25,
-                    "melee_resist_reduction_duration": 3,
-                    "dash_grace_window": 1.3
+                    "damage": 100,
+                    "dash_grace_window": 1.8
                 },
                 "upgrades": [
                     [
                         {
                             "property": "ability_cooldown",
-                            "value": -8
+                            "value": -9
                         }
                     ],
                     [
                         {
-                            "property": "melee_resist_reduction",
-                            "value": -25
+                            "property": "damage",
+                            "value": 100
                         },
                         {
-                            "property": "stun_duration",
-                            "value": 0.7
+                            "property": "slow_duration",
+                            "value": 1
                         }
                     ],
                     [
@@ -13612,7 +13626,7 @@
                     "trigger_cancel_mash_protection_on_cast",
                     "deactivate_crouch_toggle_on_cast"
                 ],
-                "cooldown": 26,
+                "cooldown": 30,
                 "duration": 8,
                 "unit_target_limit": 1,
                 "cast_delay": 0.1,
@@ -14841,9 +14855,10 @@
                     "projectile_pass_through_world",
                     "show_cast_range_as_sat_sphere_while_casting",
                     "dont_interrupt_slide_on_cast",
-                    "refund_half_cooldown_on_channel_interrupt"
+                    "refund_half_cooldown_on_channel_interrupt",
+                    "counts_as_ability_use"
                 ],
-                "cooldown": 25,
+                "cooldown": 26,
                 "cast_range": "35m",
                 "unit_target_limit": 1,
                 "charge_cooldown": -1,
@@ -14914,7 +14929,8 @@
                     "cannot_cancel_during_channel",
                     "displays_damage_impact",
                     "movement",
-                    "can_set_quick_cast"
+                    "can_set_quick_cast",
+                    "flying"
                 ],
                 "cooldown": 21,
                 "unit_target_limit": 1,
@@ -14937,7 +14953,7 @@
                     "explosion_damage": 70,
                     "explosion_bullet_damage": 70
                 },
-                "radius": "8.0m",
+                "radius": "6.5m",
                 "upgrades": [
                     [
                         {
@@ -14989,8 +15005,8 @@
                     "displays_damage_impact",
                     "dont_aim_facing_enemy",
                     "require_ability_button_to_cancel",
-                    "do_not_allow_spam_proc",
-                    "do_not_cancel_on_parry"
+                    "do_not_cancel_on_parry",
+                    "counts_as_ability_use"
                 ],
                 "cooldown": 22,
                 "duration": 2,
@@ -15536,7 +15552,7 @@
                     [
                         {
                             "property": "return_fire_chance",
-                            "value": 15
+                            "value": 20
                         },
                         {
                             "property": "ability_cooldown",
@@ -15579,7 +15595,7 @@
                     "damage": 200,
                     "flag_duration": 12,
                     "toss_duration": 1.2,
-                    "bonus_move_speed": "4m",
+                    "bonus_move_speed": "5m",
                     "ally_damage_reduction": 15,
                     "slow_percent": 40,
                     "dash_slow_percent": -20
@@ -16003,7 +16019,7 @@
                     [
                         {
                             "property": "bullet_damage_multiplier",
-                            "value": 30
+                            "value": 45
                         },
                         {
                             "property": "cooldown_reduction_per_hit",
@@ -16426,7 +16442,8 @@
                     "no_target",
                     "displays_damage_impact",
                     "dont_interrupt_slide_on_cast",
-                    "do_not_allow_spam_proc"
+                    "do_not_allow_spam_proc",
+                    "does_not_count_as_ability_use"
                 ],
                 "unit_target_limit": 1,
                 "cast_delay": 0.1,
@@ -16618,13 +16635,13 @@
                     "damage": 50,
                     "explode_radius": "3.5m",
                     "explode_time_interval": 0.05,
-                    "debuff_duration": 16,
+                    "debuff_duration": 10,
                     "tech_power_gain": 10,
                     "max_stacks": 45,
                     "projectile_turn_max_degrees": 270,
                     "pull_distance": "0m",
                     "pull_duration": 0.6,
-                    "magic_damage_per_bullet": 8
+                    "magic_damage_per_bullet": 12
                 },
                 "upgrades": [
                     [
@@ -16640,7 +16657,7 @@
                         },
                         {
                             "property": "debuff_duration",
-                            "value": 8
+                            "value": 6
                         }
                     ],
                     [
@@ -16752,7 +16769,8 @@
                     "projectile_fired_as_bullet",
                     "cooldown_on_channel_end",
                     "dont_interrupt_slide_on_cast",
-                    "holds_at_max_channel"
+                    "holds_at_max_channel",
+                    "can_cast_on_zipline"
                 ],
                 "cooldown": 28,
                 "cast_range": "12m",
@@ -16849,9 +16867,9 @@
                     "time_to_lose_lockon_stack": 2,
                     "losing_lock_grace_time": 1,
                     "max_lockon_stacks": 1,
-                    "time_to_max_stacks": 3.5,
+                    "time_to_max_stacks": 4,
                     "max_slow": 32,
-                    "barrage_max_damage": 450,
+                    "barrage_max_damage": 650,
                     "tick_damage_increase_per_hit": 30,
                     "tick_interval": 0.15,
                     "barrage_start_delay_min": 1.2,
@@ -16860,7 +16878,7 @@
                     "hex_duration": 2.75
                 },
                 "cooldown": 150,
-                "cast_range": "18m",
+                "cast_range": "20m",
                 "unit_target_limit": 9999,
                 "cast_delay": 0.15,
                 "channel_time": 6.5,

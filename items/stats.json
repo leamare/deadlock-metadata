@@ -876,7 +876,7 @@
         "ability": [],
         "bullet": {
             "damage_pct": 10,
-            "attack_range_pct": 20
+            "attack_range_pct": 18
         },
         "vitality": [],
         "spirit": [],
@@ -2587,7 +2587,7 @@
             "explosion_damage": 50,
             "explosion_radius": "3m",
             "dps": 24,
-            "debuff_duration": 8,
+            "debuff_duration": 7,
             "heal_amp_receive_penalty_percent": -70,
             "heal_amp_regen_penalty_percent": -70,
             "tick_rate": 0.5,
@@ -3705,8 +3705,8 @@
         "mobility": [],
         "extra": {
             "proc_cooldown": 0.2,
-            "damage_per_chain": 43,
-            "bonus_per_chain": 43,
+            "damage_per_chain": 37,
+            "bonus_per_chain": 37,
             "chain_radius": "10m",
             "proc_chance": 20,
             "chain_count": 6,
@@ -4060,7 +4060,7 @@
             "heal_on_activate": 250
         },
         "active": {
-            "cooldown": 45,
+            "cooldown": 52,
             "recharge_speed": -1
         }
     },
@@ -5120,7 +5120,7 @@
             "heal_amp_regen_penalty_percent": -60
         },
         "active": {
-            "cooldown": 90,
+            "cooldown": 105,
             "recharge_speed": -1
         }
     },

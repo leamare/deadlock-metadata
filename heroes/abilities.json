@@ -1363,6 +1363,10 @@
                             "upgrade_type": "add_to_scale"
                         },
                         {
+                            "property": "card_resource_gen_pct_scale",
+                            "value": 8
+                        },
+                        {
                             "property": "club_slow_percent",
                             "value": 12
                         }
@@ -2552,11 +2556,11 @@
                 "special_props": {
                     "channel_slow_percent": 8,
                     "dps": 45,
+                    "min_effectiveness_percent": 25,
                     "tick_rate": 0.1,
                     "path_length": "25m",
                     "path_width": "1.1m",
                     "camera_distance": 250,
-                    "min_slow_percent": 24,
                     "max_slow_percent": 16,
                     "max_fire_rate_slow_percent": 20,
                     "max_ground_dash_reduction_percent": -18,
@@ -5236,15 +5240,15 @@
                 "charge_cooldown": -1,
                 "special_props": {
                     "pulse_interval": 0.5,
-                    "pulse_d_p_s": 70,
-                    "health_steal_pct_hero": 90,
+                    "pulse_d_p_s": 65,
+                    "health_steal_pct_hero": 70,
                     "health_steal_pct": 15,
                     "cone_angle": 115,
                     "bonus_move_speed": "0m",
                     "bullet_resist": 50,
                     "tech_resist": 50
                 },
-                "radius": "12m",
+                "radius": "11m",
                 "upgrades": [
                     [
                         {
@@ -5255,11 +5259,15 @@
                     [
                         {
                             "property": "pulse_d_p_s",
-                            "value": 50
+                            "value": 40
                         },
                         {
                             "property": "ability_cooldown",
                             "value": -40
+                        },
+                        {
+                            "property": "health_steal_pct_hero",
+                            "value": 20
                         }
                     ],
                     [
@@ -13554,7 +13562,7 @@
                     "displays_damage_impact",
                     "castable_while_busy"
                 ],
-                "cooldown": 22,
+                "cooldown": 20,
                 "cast_range": "35m",
                 "unit_target_limit": 1,
                 "channel_time": 0.8,
@@ -13594,7 +13602,7 @@
                         },
                         {
                             "property": "slow_duration",
-                            "value": 1
+                            "value": 1.25
                         }
                     ],
                     [
@@ -16620,7 +16628,7 @@
                     "displays_damage_impact",
                     "dont_interrupt_slide_on_cast"
                 ],
-                "cooldown": 28,
+                "cooldown": 26,
                 "cast_range": "35m",
                 "unit_target_limit": 1,
                 "charges": 1,
@@ -16641,7 +16649,7 @@
                     "projectile_turn_max_degrees": 270,
                     "pull_distance": "0m",
                     "pull_duration": 0.6,
-                    "magic_damage_per_bullet": 12
+                    "magic_damage_per_bullet": 18
                 },
                 "upgrades": [
                     [
@@ -16687,7 +16695,7 @@
                     "non_combat",
                     "castable_while_busy"
                 ],
-                "cooldown": 32,
+                "cooldown": 30,
                 "duration": 10,
                 "unit_target_limit": 1,
                 "charge_cooldown": -1,
@@ -16696,6 +16704,7 @@
                 "special_props": {
                     "bonus_move_speed": "5m",
                     "crouch_move_speed_bonus": "3.5m",
+                    "melee_spirit_damage": 26,
                     "heavy_melee_spirit_damage": 75,
                     "heavy_melee_slow_percent": 50,
                     "heavy_melee_dash_slow_percent": -25,
@@ -16893,7 +16902,7 @@
                         },
                         {
                             "property": "ability_cast_range",
-                            "value": "4m"
+                            "value": "5m"
                         }
                     ],
                     [
